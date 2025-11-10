@@ -15,6 +15,7 @@
     "db:reset": "npm run db:schema && npm run db:seed"
   },
   "dependencies": {
+    "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "pg": "^8.16.3"
   },
